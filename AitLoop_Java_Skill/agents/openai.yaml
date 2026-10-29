@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java Repository API Completion v4"
+  short_description: "Strict Java API retrieval, generation, compile and feedback workflow"
+  default_prompt: "Use the complete Java repository API completion workflow and save every required artifact."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Python 仓库 API 补全 v4"
+  short_description: "严格执行 API 检索、重排、生成与反馈的完整流程"
+  default_prompt: "使用 $python-repo-api-completion-v4 严格走完这个 Python 仓库的 API 检索、重排、生成、编译反馈和 H1/H2 API 反馈流程。"

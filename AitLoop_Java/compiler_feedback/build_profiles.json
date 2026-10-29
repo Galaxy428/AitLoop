@@ -1,0 +1,29 @@
+{
+  "defaults": {"tool": "maven", "java": "17.0.9-amzn", "maven": "3.8.8", "timeout": 1800},
+  "repositories": {
+    "alibaba/fastjson": {"java": "8.0.392-amzn"},
+    "google/gson": {"java": "8.0.392-amzn"},
+    "jwtk/jjwt": {"java": "8.0.392-amzn"},
+    "stanfordnlp/CoreNLP": {"java": "8.0.392-amzn"},
+    "karatelabs/karate": {"java": "11.0.21-amzn"},
+    "swagger-api/swagger-core": {"java": "11.0.21-amzn"},
+    "GoogleContainerTools/jib": {"tool": "gradle", "java": "8.0.392-amzn", "gradle": "5.2.1"},
+    "junit-team/junit5": {"tool": "gradle", "java": "11.0.21-amzn", "gradle": "5.4.1"},
+    "jMonkeyEngine/jmonkeyengine": {"tool": "gradle", "java": "8.0.392-amzn", "gradle": "7.6.2"},
+    "logisim-evolution/logisim-evolution": {"tool": "gradle", "java": "11.0.21-amzn", "gradle": "7.0.2"},
+    "web3j/web3j": {"tool": "gradle", "java": "17.0.9-amzn", "gradle": "7.6"},
+    "zaproxy/zaproxy": {"tool": "gradle", "java": "11.0.21-amzn", "gradle": "7.0.2"}
+  },
+  "versions": {
+    "zaproxy__zaproxy__2.7": {"java": "11.0.21-amzn", "gradle": "5.4.1"},
+    "zaproxy__zaproxy__2.8": {"java": "11.0.21-amzn", "gradle": "5.4.1"},
+    "zaproxy__zaproxy__2.11": {"java": "11.0.21-amzn", "gradle": "7.5"},
+    "jMonkeyEngine__jmonkeyengine__3.6": {"java": "11.0.21-amzn", "gradle": "6.9.2"},
+    "jMonkeyEngine__jmonkeyengine__3.7": {"java": "11.0.21-amzn", "gradle": "7.6.2"},
+    "junit-team__junit5__5.4": {"java": "11.0.21-amzn", "gradle": "5.1.1"},
+    "junit-team__junit5__5.5": {"java": "11.0.21-amzn", "gradle": "5.2.1"},
+    "junit-team__junit5__5.6": {"java": "11.0.21-amzn", "gradle": "6.8.3"},
+    "logisim-evolution__logisim-evolution__3.7": {"java": "17.0.9-amzn", "gradle": "7.5"}
+  },
+  "instances": {}
+}
